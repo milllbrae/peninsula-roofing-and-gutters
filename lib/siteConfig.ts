@@ -17,6 +17,11 @@ export const siteConfig = {
 
 export const primaryPhone = siteConfig.phones.find((p) => p.primary)!;
 
+/** Google Maps embed for the SF Peninsula service area. No street address on file. */
+export const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(
+  "San Francisco Peninsula, CA"
+)}&z=10&output=embed`;
+
 export const navLinks = [
   { label: "Services", href: "#services" },
   { label: "Estimate", href: "#estimate" },
